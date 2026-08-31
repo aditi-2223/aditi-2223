@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-🎓 Currently a Second-year undergraduate majoring in Software Development & Cybersecurity <br>🔭 Building full-stack web apps with strong focus on frontend with React, actively expanding into backend with Node.js & Express<br>💻 Building personal projects to put theory into practice — from React interfaces to backend APIs <br>🌱 Continuously growing across the stack — from UI to APIs to secure, production-ready code<br>🤝 Open to collaborating on web dev or security-adjacent projects — happy to contribute, learn, and build alongside others<br>
+🎓 Currently a Second-year undergraduate majoring in Software Development & Cybersecurity <br>🔭 Building full-stack web apps with strong focus on frontend with React, actively expanding into backend with Node.js & Express<br>💻 Building personal projects to put theory into practice - from React interfaces to backend APIs <br>🌱 Continuously growing across the stack - from UI to APIs to secure, production-ready code<br>🤝 Open to collaborating on web dev or security-adjacent projects - happy to contribute, learn, and build alongside others<br>
 
 
 # 💻 Tech Stack:
