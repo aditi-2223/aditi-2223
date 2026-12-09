@@ -1,7 +1,9 @@
 
 <!-- ================= HEADER ================= -->
 
-<h1 align="center">Hello, World. ✧</h1>
+<p align="center">
+  <img src="./profile/headings/hello-world.svg" width="500" alt="Hello, World." />
+</p>
 
 <p align="center">
   <i>Software Development & Cybersecurity Undergraduate</i>
@@ -15,7 +17,7 @@
 
 <!-- ================= ABOUT ME ================= -->
 
-## ✧ About Me
+<img src="./profile/headings/about-me.svg" width="500" alt="About Me" />
 
 I'm an undergraduate majoring in **Software Development and Cybersecurity**, interested in building practical applications and exploring how software works behind the scenes.
 
@@ -62,7 +64,7 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= PROJECTS ================= -->
 
-## ✧ Featured Projects
+<img src="./profile/headings/featured-projects.svg" width="500" alt="Featured Projects" />
 
 | Project | Description |
 |---|---|
@@ -92,7 +94,7 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= CONNECT ================= -->
 
-## ✧ Let's Connect
+<img src="./profile/headings/lets-connect.svg" width="500" alt="Let's Connect" />
 
 <p align="center">
   <a href="https://github.com/aditi-2223">
