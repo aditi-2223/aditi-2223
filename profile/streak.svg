@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="495" height="180" viewBox="0 0 495 180">
+    <rect width="495" height="180" rx="12" fill="#0D0D12"/>
+    <rect x="1" y="1" width="493" height="178"
+    rx="11" fill="none" stroke="#302630"/>
+    <text x="24" y="32" fill="#D9A9C0" font-size="15"
+    font-family="Arial" font-weight="bold">Contribution Streak</text>
+    
+<text x="35" y="95" fill="#F0C9DD" font-size="35">1</text>
+<text x="35" y="120" fill="#B8AEB7" font-size="12">Current streak (days)</text>
+
+<text x="270" y="95" fill="#F0C9DD" font-size="35">3</text>
+<text x="270" y="120" fill="#B8AEB7" font-size="12">Longest streak (days)</text>
+
+    </svg>

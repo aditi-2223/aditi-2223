@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="495" height="190" viewBox="0 0 495 190">
+    <rect width="495" height="190" rx="12" fill="#0D0D12"/>
+    <rect x="1" y="1" width="493" height="188"
+    rx="11" fill="none" stroke="#302630"/>
+    <text x="24" y="32" fill="#D9A9C0" font-size="15"
+    font-family="Arial" font-weight="bold">Most Used Languages</text>
+    
+    <text x="25" y="62" fill="#EAE5EA" font-size="11">Java</text>
+
+    <rect x="135" y="51" width="280" height="9"
+    rx="4" fill="#17151B"/>
+
+    <rect x="135" y="51" width="171.8"
+    height="9" rx="4" fill="#D9A9C0"/>
+
+    <text x="455" y="62" text-anchor="end"
+    fill="#B8AEB7" font-size="10">61.4%</text>
+    
+    <text x="25" y="85" fill="#EAE5EA" font-size="11">C#</text>
+
+    <rect x="135" y="74" width="280" height="9"
+    rx="4" fill="#17151B"/>
+
+    <rect x="135" y="74" width="62.4"
+    height="9" rx="4" fill="#D9A9C0"/>
+
+    <text x="455" y="85" text-anchor="end"
+    fill="#B8AEB7" font-size="10">22.3%</text>
+    
+    <text x="25" y="108" fill="#EAE5EA" font-size="11">CSS</text>
+
+    <rect x="135" y="97" width="280" height="9"
+    rx="4" fill="#17151B"/>
+
+    <rect x="135" y="97" width="32.0"
+    height="9" rx="4" fill="#D9A9C0"/>
+
+    <text x="455" y="108" text-anchor="end"
+    fill="#B8AEB7" font-size="10">11.4%</text>
+    
+    <text x="25" y="131" fill="#EAE5EA" font-size="11">HTML</text>
+
+    <rect x="135" y="120" width="280" height="9"
+    rx="4" fill="#17151B"/>
+
+    <rect x="135" y="120" width="12.1"
+    height="9" rx="4" fill="#D9A9C0"/>
+
+    <text x="455" y="131" text-anchor="end"
+    fill="#B8AEB7" font-size="10">4.3%</text>
+    
+    <text x="25" y="154" fill="#EAE5EA" font-size="11">JavaScript</text>
+
+    <rect x="135" y="143" width="280" height="9"
+    rx="4" fill="#17151B"/>
+
+    <rect x="135" y="143" width="1.7"
+    height="9" rx="4" fill="#D9A9C0"/>
+
+    <text x="455" y="154" text-anchor="end"
+    fill="#B8AEB7" font-size="10">0.6%</text>
+    
+    </svg>
