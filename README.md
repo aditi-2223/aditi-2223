@@ -17,7 +17,9 @@
 
 <!-- ================= ABOUT ME ================= -->
 
-<img src="./profile/headings/about-me.svg" width="500" alt="About Me" />
+<p align="center">
+  <img src="./profile/headings/about-me.svg" width="500" alt="About Me" />
+</p>
 
 I'm an undergraduate majoring in **Software Development and Cybersecurity**, interested in building practical applications and exploring how software works behind the scenes.
 
@@ -29,7 +31,9 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= TECH STACK ================= -->
 
-## ✧ Tech Stack
+<p align="center">
+  <img src="./profile/headings/tech-stack.svg" width="500" alt="Tech Stack" />
+</p>
 
 <p align="center">
   <b>Languages</b>
@@ -64,7 +68,9 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= PROJECTS ================= -->
 
-<img src="./profile/headings/featured-projects.svg" width="500" alt="Featured Projects" />
+<p align="center">
+  <img src="./profile/headings/featured-projects.svg" width="500" alt="Featured Projects" />
+</p>
 
 | Project | Description |
 |---|---|
@@ -73,7 +79,9 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= GITHUB STATS ================= -->
 
-## ✧ GitHub Statistics
+<p align="center">
+  <img src="./profile/headings/github-statistics.svg" width="500" alt="GitHub Statistics" />
+</p>
 
 <p align="center">
   <img src="./profile/stats.svg" height="165" alt="GitHub statistics" />
@@ -86,7 +94,9 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= CONTRIBUTIONS ================= -->
 
-## ✧ Contribution Activity
+<p align="center">
+  <img src="./profile/headings/contribution-activity.svg" width="500" alt="Contribution Activity" />
+</p>
 
 <p align="center">
   <img src="./profile/activity.svg" width="100%" alt="GitHub contribution activity" />
@@ -94,7 +104,9 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
 
 <!-- ================= CONNECT ================= -->
 
-<img src="./profile/headings/lets-connect.svg" width="500" alt="Let's Connect" />
+<p align="center">
+  <img src="./profile/headings/lets-connect.svg" width="500" alt="Let's Connect" />
+</p>
 
 <p align="center">
   <a href="https://github.com/aditi-2223">
