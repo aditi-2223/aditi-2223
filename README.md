@@ -1,30 +1,105 @@
-## Hi there 👋
-# 💫 About Me:
-🎓 Currently a Second-year undergraduate majoring in Software Development & Cybersecurity <br>🔭 Building full-stack web apps with strong focus on frontend with React, actively expanding into backend with Node.js & Express<br>💻 Building personal projects to put theory into practice - from React interfaces to backend APIs <br>🌱 Continuously growing across the stack - from UI to APIs to secure, production-ready code<br>🤝 Open to collaborating on web dev or security-adjacent projects - happy to contribute, learn, and build alongside others<br>
 
+<!-- HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D12&height=180&section=header&text=Hello,%20World.&fontSize=44&fontColor=D9A9C0&fontAlignY=40&desc=Welcome%20to%20my%20corner%20of%20GitHub&descSize=14&descColor=B8AEB7&descAlignY=65" width="100%" />
+</p>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=aditi-2223&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=aditi-2223&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=aditi-2223&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<h2 align="center">Hi, I'm Aditi ✧</h2>
+
+<p align="center">
+  <i>Software Development & Cybersecurity Undergraduate</i>
+</p>
+
+<p align="center">
+  Building, learning and turning ideas into working projects.
+</p>
 
 ---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ✧ About Me
 
-<!--
-**aditi-2223/aditi-2223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate majoring in **Software Development and Cybersecurity**, interested in building practical applications and exploring how software works behind the scenes.
 
-Here are some ideas to get you started:
+I enjoy developing full-stack projects, creating user-friendly interfaces and learning how different technologies come together to build functional applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Exploring full-stack web development.
+- Working with React and expanding my knowledge of backend development.
+- Interested in software engineering, application development and cybersecurity.
+- Building personal projects to put theory into practice.
+- Always learning, experimenting and improving through hands-on development.
+
+---
+
+## ✧ Tech Stack
+
+**Languages**
+
+![C#](https://img.shields.io/badge/C%23-17151B?style=for-the-badge&logo=csharp&logoColor=D9A9C0)
+![HTML5](https://img.shields.io/badge/HTML5-17151B?style=for-the-badge&logo=html5&logoColor=D9A9C0)
+![CSS3](https://img.shields.io/badge/CSS3-17151B?style=for-the-badge&logo=css3&logoColor=D9A9C0)
+![JavaScript](https://img.shields.io/badge/JavaScript-17151B?style=for-the-badge&logo=javascript&logoColor=D9A9C0)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-17151B?style=for-the-badge&logo=react&logoColor=D9A9C0)
+![Vite](https://img.shields.io/badge/Vite-17151B?style=for-the-badge&logo=vite&logoColor=D9A9C0)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-17151B?style=for-the-badge&logo=bootstrap&logoColor=D9A9C0)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-17151B?style=for-the-badge&logo=mysql&logoColor=D9A9C0)
+![SQLite](https://img.shields.io/badge/SQLite-17151B?style=for-the-badge&logo=sqlite&logoColor=D9A9C0)
+![Git](https://img.shields.io/badge/Git-17151B?style=for-the-badge&logo=git&logoColor=D9A9C0)
+![GitHub](https://img.shields.io/badge/GitHub-17151B?style=for-the-badge&logo=github&logoColor=D9A9C0)
+![VS Code](https://img.shields.io/badge/VS_Code-17151B?style=for-the-badge&logo=visualstudiocode&logoColor=D9A9C0)
+
+---
+
+## ✧ Featured Projects
+
+A selection of projects I've worked on while developing my software engineering skills.
+
+| Project | Description |
+|---|---|
+| [AeroLink](https://github.com/aditi-2223/AeroLink) | A C#/.NET web application designed to support airline operations, employee authentication and baggage management workflows. |
+| [WildTrack](https://github.com/aditi-2223/CAB302-WildTrack) | A software development project focused on application design and implementation. |
+
+---
+
+## ✧ GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aditi-2223&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=D9A9C0&icon_color=D9A9C0&text_color=B8AEB7&ring_color=D9A9C0" />
+  <img height="165" src="https://streak-stats.demolab.com?user=aditi-2223&hide_border=true&background=0D0D12&ring=D9A9C0&fire=D9A9C0&currStreakLabel=D9A9C0&sideLabels=B8AEB7&currStreakNum=EAE5EA&sideNums=EAE5EA&dates=827783" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditi-2223&layout=compact&hide_border=true&bg_color=0D0D12&title_color=D9A9C0&text_color=B8AEB7" />
+</p>
+
+---
+
+## ✧ Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aditi-2223&bg_color=0D0D12&color=B8AEB7&title_color=D9A9C0&line=D9A9C0&point=F0C9DD&area=true&area_color=30202B&hide_border=true&custom_title=My%20Coding%20Journey" width="100%" />
+</p>
+
+---
+
+## ✧ Let's Connect
+
+<p align="center">
+  <a href="https://github.com/aditi-2223">
+    <img src="https://img.shields.io/badge/GitHub-17151B?style=for-the-badge&logo=github&logoColor=D9A9C0" />
+  </a>
+  <!-- Add your LinkedIn and email links here -->
+</p>
+
+<p align="center">
+  <i>Thanks for stopping by. Have a lovely day! ✧</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D12&height=65&section=footer" width="100%" />
+</p>
