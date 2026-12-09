@@ -1,0 +1,227 @@
+
+name: Generate GitHub Profile Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "README.md"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+  read:user
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p profile
+
+          cat > generate.py <<'PY'
+          import os
+          import json
+          import urllib.request
+          import html
+          from datetime import datetime, timedelta, timezone
+
+          USER = "aditi-2223"
+          BG = "#0D0D12"
+          PANEL = "#17151B"
+          PINK = "#D9A9C0"
+          LIGHT = "#F0C9DD"
+          MUTED = "#B8AEB7"
+          WHITE = "#EAE5EA"
+
+          def api(url):
+              req = urllib.request.Request(
+                  url,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+                      "Accept": "application/vnd.github+json"
+                  }
+              )
+              with urllib.request.urlopen(req) as r:
+                  return json.loads(r.read())
+
+          def graphql(query):
+              data = json.dumps({"query": query}).encode()
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=data,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+                      "Content-Type": "application/json"
+                  }
+              )
+              with urllib.request.urlopen(req) as r:
+                  result = json.loads(r.read())
+              if "errors" in result:
+                  raise RuntimeError(result["errors"])
+              return result["data"]["user"]["contributionsCollection"]
+
+          def svg(title, content, height=180):
+              return f'''<svg xmlns="http://www.w3.org/2000/svg"
+              width="495" height="{height}" viewBox="0 0 495 {height}">
+              <rect width="495" height="{height}" rx="12" fill="{BG}"/>
+              <rect x="1" y="1" width="493" height="{height-2}"
+              rx="11" fill="none" stroke="#302630"/>
+              <text x="24" y="32" fill="{PINK}" font-size="15"
+              font-family="Arial" font-weight="bold">{html.escape(title)}</text>
+              {content}
+              </svg>'''
+
+          def save(name, content):
+              with open("profile/" + name, "w") as f:
+                  f.write(content)
+
+          # Public repositories and language statistics
+          repos = api(
+              f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner"
+          )
+          repos = [r for r in repos if not r["fork"]]
+          stars = sum(r["stargazers_count"] for r in repos)
+          followers = api(f"https://api.github.com/users/{USER}")["followers"]
+
+          languages = {}
+          for repo in repos:
+              for lang, count in api(repo["languages_url"]).items():
+                  languages[lang] = languages.get(lang, 0) + count
+
+          top = sorted(languages.items(), key=lambda x: x[1], reverse=True)[:5]
+          total_bytes = sum(languages.values()) or 1
+
+          # Contribution calendar for the last 12 months
+          today = datetime.now(timezone.utc).date()
+          start = today - timedelta(days=364)
+          query = f'''
+          {{
+            user(login: "{USER}") {{
+              contributionsCollection(from: "{start}T00:00:00Z",
+              to: "{today}T23:59:59Z") {{
+                totalContributions
+                contributionCalendar {{
+                  totalContributions
+                  weeks {{
+                    contributionDays {{
+                      date
+                      contributionCount
+                    }}
+                  }}
+                }}
+              }}
+            }}
+          }}
+          '''
+
+          collection = graphql(query)
+          calendar = collection["contributionCalendar"]
+          days = [
+              d for week in calendar["weeks"]
+              for d in week["contributionDays"]
+          ]
+
+          contributions = calendar["totalContributions"]
+
+          # Calculate current and longest contribution streak
+          longest = current = run = 0
+          for d in days:
+              if d["contributionCount"] > 0:
+                  run += 1
+                  longest = max(longest, run)
+              else:
+                  run = 0
+
+          for d in reversed(days):
+              if d["contributionCount"] > 0:
+                  current += 1
+              else:
+                  if d["date"] == today.isoformat():
+                      continue
+                  break
+
+          # Statistics card
+          stats = f'''
+          <text x="28" y="82" fill="{WHITE}" font-size="24">{contributions}</text>
+          <text x="28" y="103" fill="{MUTED}" font-size="11">Contributions (last year)</text>
+          <text x="265" y="82" fill="{WHITE}" font-size="24">{len(repos)}</text>
+          <text x="265" y="103" fill="{MUTED}" font-size="11">Public repositories</text>
+          <text x="28" y="145" fill="{WHITE}" font-size="20">{stars}</text>
+          <text x="28" y="163" fill="{MUTED}" font-size="11">Repository stars</text>
+          <text x="265" y="145" fill="{WHITE}" font-size="20">{followers}</text>
+          <text x="265" y="163" fill="{MUTED}" font-size="11">Followers</text>
+          '''
+          save("stats.svg", svg("GitHub Statistics", stats))
+
+          # Streak card
+          streak = f'''
+          <text x="35" y="95" fill="{LIGHT}" font-size="35">{current}</text>
+          <text x="35" y="120" fill="{MUTED}" font-size="12">Current streak (days)</text>
+          <text x="270" y="95" fill="{LIGHT}" font-size="35">{longest}</text>
+          <text x="270" y="120" fill="{MUTED}" font-size="12">Longest streak (days)</text>
+          '''
+          save("streak.svg", svg("Contribution Streak", streak))
+
+          # Top languages card
+          bars = ""
+          for i, (name, count) in enumerate(top):
+              y = 62 + i * 23
+              percent = count / total_bytes * 100
+              bars += f'''
+              <text x="25" y="{y}" fill="{WHITE}" font-size="11">{html.escape(name)}</text>
+              <rect x="135" y="{y-11}" width="280" height="9"
+              rx="4" fill="{PANEL}"/>
+              <rect x="135" y="{y-11}" width="{280*percent/100:.1f}"
+              height="9" rx="4" fill="{PINK}"/>
+              <text x="455" y="{y}" text-anchor="end"
+              fill="{MUTED}" font-size="10">{percent:.1f}%</text>
+              '''
+          save("top-langs.svg", svg("Most Used Languages", bars, 190))
+
+          # Contribution activity graph (last 28 days)
+          recent = days[-28:]
+          values = [d["contributionCount"] for d in recent]
+          maximum = max(values + [1])
+          points = []
+          for i, value in enumerate(values):
+              x = 25 + i * 16.4
+              y = 145 - (value / maximum) * 85
+              points.append(f"{x:.1f},{y:.1f}")
+
+          graph = f'''
+          <polyline points="{' '.join(points)}" fill="none"
+          stroke="{PINK}" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="25" y="168" fill="{MUTED}" font-size="10">28-day contribution activity</text>
+          <text x="465" y="168" text-anchor="end"
+          fill="{LIGHT}" font-size="11">{sum(values)} contributions</text>
+          '''
+          save("activity.svg", svg("Contribution Activity", graph, 185))
+          PY
+
+          python generate.py
+
+      - name: Commit generated images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub profile statistics"
+            git push
+          fi
