@@ -6,7 +6,7 @@
     <text x="24" y="32" fill="#D9A9C0" font-size="15"
     font-family="Arial" font-weight="bold">Contribution Streak</text>
     
-<text x="35" y="95" fill="#F0C9DD" font-size="35">1</text>
+<text x="35" y="95" fill="#F0C9DD" font-size="35">0</text>
 <text x="35" y="120" fill="#B8AEB7" font-size="12">Current streak (days)</text>
 
 <text x="270" y="95" fill="#F0C9DD" font-size="35">3</text>
