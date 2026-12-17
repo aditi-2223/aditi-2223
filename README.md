@@ -102,6 +102,10 @@ I'm an undergraduate majoring in **Software Development and Cybersecurity**, int
   <img src="./profile/activity.svg" width="100%" alt="GitHub contribution activity" />
 </p>
 
+<p align="center">
+  <img src="./profile/snake-activity.gif" width="100%" alt="GitHub Contribution Snake" />
+</p>
+
 <!-- ================= CONNECT ================= -->
 
 <p align="center">
