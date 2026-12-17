@@ -9,6 +9,7 @@ on:
     paths:
       - "README.md"
       - ".github/workflows/stats.yml"
+      - "generate_snake.py"
 
 permissions:
   contents: write
@@ -25,6 +26,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install Pillow
 
       - name: Generate profile SVGs
         env:
@@ -290,12 +294,17 @@ jobs:
 
           python generate.py
 
+      - name: Generate contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python generate_snake.py
+
       - name: Commit generated images
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add profile/*.svg
+          git add profile/
 
           if ! git diff --cached --quiet; then
             git commit -m "chore: update GitHub profile statistics"
