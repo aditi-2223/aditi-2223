@@ -180,7 +180,7 @@ food_positions = {
     (col, row)
     for col in range(columns)
     for row in range(rows)
-    if contributions[col][row] > 0
+    if row < len(contributions[col]) and contributions[col][row] > 0:
 }
 
 # ==========================================
