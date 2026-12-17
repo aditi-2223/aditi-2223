@@ -108,13 +108,28 @@ total = calendar["totalContributions"]
 columns = len(weeks)
 rows = 7
 
+# Create a complete 7-day matrix for every week.
+# Missing days are filled with zero.
+# Weekday positions are aligned correctly:
+# Sunday = 0, Monday = 1, ..., Saturday = 6.
+
 contributions = [
-    [
-        day["contributionCount"]
-        for day in week["contributionDays"]
-    ]
-    for week in weeks
+    [0] * rows
+    for _ in weeks
 ]
+
+for col, week in enumerate(weeks):
+
+    for day in week["contributionDays"]:
+
+        date = datetime.strptime(
+            day["date"], "%Y-%m-%d"
+        )
+
+        row = (date.weekday() + 1) % 7
+
+        contributions[col][row] = day["contributionCount"]
+
 
 maximum = max(
     (count for week in contributions for count in week),
@@ -175,13 +190,16 @@ for row in range(rows):
     for col in week_indices:
         path.append((col, row))
 
+
 # Identify contribution cells as food.
+
 food_positions = {
     (col, row)
     for col in range(columns)
     for row in range(rows)
-    if row < len(contributions[col]) and contributions[col][row] > 0:
+    if contributions[col][row] > 0
 }
+
 
 # ==========================================
 # IMAGE SETTINGS
@@ -289,7 +307,11 @@ def make_frame(frame_number):
 
     for col, week in enumerate(weeks):
 
+        if not week["contributionDays"]:
+            continue
+
         first_day = week["contributionDays"][0]
+
         date = datetime.strptime(
             first_day["date"], "%Y-%m-%d"
         )
@@ -406,6 +428,9 @@ def make_frame(frame_number):
 # ==========================================
 # GENERATE ANIMATION
 # ==========================================
+
+if not path:
+    raise RuntimeError("No contribution calendar data available.")
 
 frames = [
     make_frame(i)
